@@ -1,0 +1,99 @@
+mensagem,intencao
+Quero marcar uma consulta,agendamento
+Gostaria de agendar um atendimento,agendamento
+Preciso passar com um médico,agendamento
+Como faço para marcar uma consulta,agendamento
+Quero cancelar minha consulta,cancelamento_consulta
+Preciso desmarcar meu atendimento,cancelamento_consulta
+Não poderei comparecer à consulta,cancelamento_consulta
+Gostaria de cancelar meu agendamento,cancelamento_consulta
+Quero cancelar meu exame,cancelamento_exame
+Preciso desmarcar um exame,cancelamento_exame
+Como cancelar um exame agendado,cancelamento_exame
+Não poderei realizar meu exame,cancelamento_exame
+Meu exame está pronto,status_exame
+Quero consultar meus resultados,status_exame
+Meu exame foi cancelado,status_exame
+Onde vejo o resultado do exame,status_exame
+Qual é o endereço da clínica,localizacao
+Onde vocês ficam,localizacao
+Como chegar até a clínica,localizacao
+Qual é a localização da unidade,localizacao
+Qual é o horário de funcionamento,horario
+Que horas vocês abrem,horario
+Que horas vocês fecham,horario
+Quais são os horários de atendimento,horario
+Preciso de uma consulta médica,agendamento
+Tem vaga para uma consulta,agendamento
+Quero reservar um horário com o médico,agendamento
+Como faço para ser atendido,agendamento
+Posso marcar um atendimento,agendamento
+Gostaria de consultar um médico,agendamento
+Quero desmarcar minha consulta,cancelamento_consulta
+Como faço para a consulta ser cancelada,cancelamento_consulta
+Não vou conseguir ir ao médico,cancelamento_consulta
+Preciso cancelar meu horário com o médico,cancelamento_consulta
+Desisti da minha consulta,cancelamento_consulta
+Posso cancelar o atendimento marcado,cancelamento_consulta
+Gostaria de cancelar meu exame,cancelamento_exame
+Não conseguirei comparecer ao exame,cancelamento_exame
+Quero desmarcar meu procedimento,cancelamento_exame
+Dá para cancelar um exame por aqui,cancelamento_exame
+Preciso cancelar o exame que marquei,cancelamento_exame
+Não quero mais realizar o exame,cancelamento_exame
+Como acessar o laudo do meu exame,status_exame
+Meu resultado ainda está no sistema,status_exame
+Onde encontro meus exames antigos,status_exame
+Já saiu o resultado do meu exame,status_exame
+Não consigo visualizar meu resultado,status_exame
+Ainda posso retirar meu laudo,status_exame
+Qual é a rua da clínica,localizacao
+Onde está localizada a unidade,localizacao
+Como faço para chegar aí,localizacao
+Pode me informar o endereço,localizacao
+Em qual bairro vocês ficam,localizacao
+Onde fica a recepção,localizacao
+Vocês atendem aos sábados,horario
+Até que horas funciona a clínica,horario
+Qual o horário de abertura,horario
+Quando começa o atendimento,horario
+A clínica está aberta hoje,horario
+Quais dias vocês funcionam,horario
+Olá,saudacao
+Oi,saudacao
+Opa,saudacao
+Bom dia,saudacao
+Boa tarde,saudacao
+Boa noite,saudacao
+Tudo bem,saudacao
+Como vai,saudacao
+Olá tudo bem,saudacao
+Oi como você está,saudacao
+Qual a previsão do tempo,fora_escopo
+Quem ganhou o jogo,fora_escopo
+Conte uma piada,fora_escopo
+Me ensine a cozinhar,fora_escopo
+Qual é a capital da França,fora_escopo
+Quero comprar um celular,fora_escopo
+Me indique um filme,fora_escopo
+Quanto custa um carro,fora_escopo
+Quem é o presidente,fora_escopo
+Qual é a cotação do dólar,fora_escopo
+É possível agendar uma consulta,agendamento
+É possível cancelar uma consulta,cancelamento_consulta
+Queria marcar uma consulta,agendamento
+Queria desmarcar uma consulta,cancelamento_consulta
+Preciso agendar consulta,agendamento
+Preciso cancelar consulta,cancelamento_consulta
+Vocês podem marcar minha consulta,agendamento
+Vocês podem cancelar minha consulta,cancelamento_consulta
+Quando é minha próxima consulta,status_consulta
+Qual é a data da minha consulta,status_consulta
+Minha consulta está confirmada,status_consulta
+Quero verificar meu agendamento,status_consulta
+Qual o horário da minha consulta marcada,status_consulta
+Já tenho uma consulta agendada,status_consulta
+Gostaria de consultar minha reserva médica,status_consulta
+Para quando ficou meu atendimento,status_consulta
+Quero saber se estou agendado,status_consulta
+Qual é o dia da consulta que marquei,status_consulta
